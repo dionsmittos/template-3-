@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Staalwerk Van der Berg — Precisie in Staal</title>
+  <meta name="description" content="Staalwerk Van der Berg: uw specialist in lasersnijden, zetten, lassen en coaten van staal. ISO 9001 & VCA gecertificeerd. Offerte binnen 24 uur." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#" class="nav__logo" aria-label="Staalwerk Van der Berg — naar homepagina">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="2" y="8" width="12" height="20" rx="1" fill="#F5A524"/>
+          <rect x="16" y="4" width="8" height="28" rx="1" fill="#E7EEF7"/>
+          <rect x="26" y="12" width="8" height="16" rx="1" fill="#A7B4C6"/>
+        </svg>
+        <span>Van der Berg</span>
+      </a>
+      <nav class="nav__links" aria-label="Hoofdnavigatie">
+        <a href="#capabilities">Capaciteiten</a>
+        <a href="#materials">Materialen</a>
+        <a href="#certifications">Certificeringen</a>
+        <a href="#projects">Projecten</a>
+        <a href="#contact" class="nav__cta">Offerte aanvragen</a>
+      </nav>
+      <button class="nav__burger" id="navBurger" aria-label="Menu openen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__links" aria-label="Mobiele navigatie">
+      <a href="#capabilities">Capaciteiten</a>
+      <a href="#materials">Materialen</a>
+      <a href="#certifications">Certificeringen</a>
+      <a href="#projects">Projecten</a>
+      <a href="#contact" class="nav__cta">Offerte aanvragen</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=80&auto=format"
+        >
+          <source src="https://assets.mixkit.co/videos/45349/45349-720.mp4" type="video/mp4" />
+        </video>
+        <!-- Static fallback if video fails -->
+        <img
+          class="hero__poster"
+          src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=80&auto=format"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content container">
+        <div class="hero__badge reveal">ISO 9001 & VCA** Gecertificeerd</div>
+        <h1 class="hero__title reveal">
+          Precisie in staal.<br />
+          <span class="hero__title--accent">Van ontwerp tot oplevering.</span>
+        </h1>
+        <p class="hero__sub reveal">
+          Al meer dan 25 jaar de specialist in lasersnijden, CNC-zetten, constructielassen en oppervlaktebehandeling. Wij leveren kwaliteit — op tijd, elke keer.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn btn--primary">Offerte aanvragen</a>
+          <a href="tel:+31301234567" class="btn btn--outline">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Bel ons: 030-123 4567
+          </a>
+        </div>
+
+        <div class="hero__stats reveal">
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="25">0</span><span class="hero__stat-suffix">+</span>
+            <span class="hero__stat-label">Jaar ervaring</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="3200">0</span><span class="hero__stat-suffix">+</span>
+            <span class="hero__stat-label">Projecten geleverd</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-count="98">0</span><span class="hero__stat-suffix">%</span>
+            <span class="hero__stat-label">Op tijd geleverd</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="capabilities section" id="capabilities">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Onze capaciteiten</span>
+          <h2 class="section__title">Alles onder een dak — van plaat tot eindproduct</h2>
+          <p class="section__sub">Volledig uitgerust machinepark voor elk staalproject. Grote series of enkelstuks.</p>
+        </div>
+
+        <div class="capabilities__grid">
+
+          <article class="cap-card cap-card--featured reveal">
+            <div class="cap-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=720&q=80&auto=format"
+                alt="Industriele lasersnijmachine in werking met vonken"
+                loading="lazy"
+                width="720"
+                height="480"
+              />
+            </div>
+            <div class="cap-card__body">
+              <div class="cap-card__icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-2.93-7.07-2.83 2.83M7.76 16.24l-2.83 2.83m11.31 0-2.83-2.83M7.76 7.76 4.93 4.93"/></svg>
+              </div>
+              <h3 class="cap-card__title">Lasersnijden</h3>
+              <p class="cap-card__desc">Fiber-laser tot 12kW. Staal, RVS en aluminium tot 30mm. Tolerantie +/- 0.1mm. 24/7 geautomatiseerd met belading.</p>
+              <ul class="cap-card__specs">
+                <li>Tot 30mm dikte</li>
+                <li>3000 x 6000mm werkbereik</li>
+                <li>+/- 0.1mm tolerantie</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-card__body">
+              <div class="cap-card__icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <h3 class="cap-card__title">CNC Zetten</h3>
+              <p class="cap-card__desc">CNC afkantpersen tot 320 ton en 4 meter. Complexe buigprofielen met hoge herhaalbaarheid.</p>
+            </div>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-card__body">
+              <div class="cap-card__icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><path d="M14 12a2 2 0 1 0 4 0 2 2 0 0 0-4 0zm-4 0a2 2 0 1 0-4 0m8 0h-4m-4 0h4m0 0V4m0 16v-8"/></svg>
+              </div>
+              <h3 class="cap-card__title">Constructielassen</h3>
+              <p class="cap-card__desc">MIG/MAG, TIG en robotlassen. Gecertificeerd volgens EN 1090-2 EXC3 voor dragende constructies.</p>
+            </div>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-card__body">
+              <div class="cap-card__icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <h3 class="cap-card__title">Coaten & Stralen</h3>
+              <p class="cap-card__desc">Poedercoaten, natlakken en conserveren. Eigen straalkamer voor optimale hechting tot SA 2.5.</p>
+            </div>
+          </article>
+
+          <article class="cap-card reveal">
+            <div class="cap-card__body">
+              <div class="cap-card__icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><path d="M4 20h16M4 20V10m16 10V10M4 10l8-6 8 6M8 14h2v4H8zm6 0h2v4h-2z"/></svg>
+              </div>
+              <h3 class="cap-card__title">Assemblage</h3>
+              <p class="cap-card__desc">Complete samenstellingen inclusief montage, boutverbindingen en kwaliteitscontrole. Klaar voor installatie.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERIALS & SPECS -->
+    <section class="materials section" id="materials">
+      <div class="container">
+        <div class="materials__layout">
+          <div class="materials__text reveal">
+            <span class="section__tag">Materialen & specificaties</span>
+            <h2 class="section__title">Elk staaltype,<br/>elke toepassing</h2>
+            <p class="section__sub">Wij verwerken een breed scala aan metalen en leveren conform uw technische eisen.</p>
+
+            <div class="materials__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=640&q=80&auto=format"
+                alt="Gestapelde staalplaten in een magazijn"
+                loading="lazy"
+                width="640"
+                height="420"
+              />
+            </div>
+          </div>
+
+          <div class="materials__specs reveal">
+            <div class="spec-group">
+              <h3 class="spec-group__title">Materialen</h3>
+              <ul class="spec-list">
+                <li><span class="spec-list__dot"></span>Constructiestaal (S235 – S355)</li>
+                <li><span class="spec-list__dot"></span>RVS (304, 316L, Duplex)</li>
+                <li><span class="spec-list__dot"></span>Aluminium (5083, 6082)</li>
+                <li><span class="spec-list__dot"></span>Corten / weervast staal</li>
+                <li><span class="spec-list__dot"></span>Slijtplaat (Hardox 400/450)</li>
+              </ul>
+            </div>
+
+            <div class="spec-group">
+              <h3 class="spec-group__title">Specificaties</h3>
+              <div class="spec-table">
+                <div class="spec-row">
+                  <span class="spec-row__label">Plaatdikte</span>
+                  <span class="spec-row__value">0.5 – 30 mm</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-row__label">Max. plaatformaat</span>
+                  <span class="spec-row__value">3000 x 6000 mm</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-row__label">Tolerantie snijwerk</span>
+                  <span class="spec-row__value">+/- 0.1 mm</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-row__label">Zetcapaciteit</span>
+                  <span class="spec-row__value">320 ton / 4000 mm</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-row__label">Lascertificering</span>
+                  <span class="spec-row__value">EN 1090-2 EXC3</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-row__label">Levertijd standaard</span>
+                  <span class="spec-row__value">5 – 10 werkdagen</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-row__label">Spoedleveringen</span>
+                  <span class="spec-row__value">Vanaf 24 uur</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="certs section" id="certifications">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Kwaliteit & veiligheid</span>
+          <h2 class="section__title">Gecertificeerd op elk niveau</h2>
+          <p class="section__sub">Onze certificeringen garanderen dat elk product voldoet aan de hoogste industrienormen.</p>
+        </div>
+
+        <div class="certs__marquee reveal" aria-label="Certificeringen">
+          <div class="certs__track">
+            <div class="cert-badge">
+              <div class="cert-badge__icon">ISO</div>
+              <div class="cert-badge__text">
+                <strong>ISO 9001:2015</strong>
+                <span>Kwaliteitsmanagement</span>
+              </div>
+            </div>
+            <div class="cert-badge">
+              <div class="cert-badge__icon">VCA</div>
+              <div class="cert-badge__text">
+                <strong>VCA**</strong>
+                <span>Veiligheid, Gezondheid & Milieu</span>
+              </div>
+            </div>
+            <div class="cert-badge">
+              <div class="cert-badge__icon">CE</div>
+              <div class="cert-badge__text">
+                <strong>CE Markering</strong>
+                <span>EN 1090-1 / EN 1090-2</span>
+              </div>
+            </div>
+            <div class="cert-badge">
+              <div class="cert-badge__icon">EN</div>
+              <div class="cert-badge__text">
+                <strong>EN 1090-2 EXC3</strong>
+                <span>Uitvoeringsklasse 3</span>
+              </div>
+            </div>
+            <div class="cert-badge">
+              <div class="cert-badge__icon">ISO</div>
+              <div class="cert-badge__text">
+                <strong>ISO 3834-2</strong>
+                <span>Laskwaliteit</span>
+              </div>
+            </div>
+            <div class="cert-badge">
+              <div class="cert-badge__icon">NEN</div>
+              <div class="cert-badge__text">
+                <strong>NEN-EN 14399</strong>
+                <span>Boutverbindingen</span>
+              </div>
+            </div>
+            <!-- Duplicate set for seamless marquee -->
+            <div class="cert-badge" aria-hidden="true">
+              <div class="cert-badge__icon">ISO</div>
+              <div class="cert-badge__text">
+                <strong>ISO 9001:2015</strong>
+                <span>Kwaliteitsmanagement</span>
+              </div>
+            </div>
+            <div class="cert-badge" aria-hidden="true">
+              <div class="cert-badge__icon">VCA</div>
+              <div class="cert-badge__text">
+                <strong>VCA**</strong>
+                <span>Veiligheid, Gezondheid & Milieu</span>
+              </div>
+            </div>
+            <div class="cert-badge" aria-hidden="true">
+              <div class="cert-badge__icon">CE</div>
+              <div class="cert-badge__text">
+                <strong>CE Markering</strong>
+                <span>EN 1090-1 / EN 1090-2</span>
+              </div>
+            </div>
+            <div class="cert-badge" aria-hidden="true">
+              <div class="cert-badge__icon">EN</div>
+              <div class="cert-badge__text">
+                <strong>EN 1090-2 EXC3</strong>
+                <span>Uitvoeringsklasse 3</span>
+              </div>
+            </div>
+            <div class="cert-badge" aria-hidden="true">
+              <div class="cert-badge__icon">ISO</div>
+              <div class="cert-badge__text">
+                <strong>ISO 3834-2</strong>
+                <span>Laskwaliteit</span>
+              </div>
+            </div>
+            <div class="cert-badge" aria-hidden="true">
+              <div class="cert-badge__icon">NEN</div>
+              <div class="cert-badge__text">
+                <strong>NEN-EN 14399</strong>
+                <span>Boutverbindingen</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Recente projecten</span>
+          <h2 class="section__title">Bewezen in de praktijk</h2>
+          <p class="section__sub">Een selectie van onze recente projecten in diverse sectoren.</p>
+        </div>
+
+        <div class="projects__grid">
+          <article class="project-card project-card--wide reveal">
+            <img
+              src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80&auto=format"
+              alt="Stalen draagconstructie voor commercieel gebouw"
+              loading="lazy"
+              width="800"
+              height="500"
+            />
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Utiliteitsbouw</span>
+              <h3 class="project-card__title">Draagconstructie distributiecentrum Tilburg</h3>
+              <p class="project-card__meta">240 ton staal &middot; EN 1090-2 EXC3</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1513828583688-c52646db42da?w=600&q=80&auto=format"
+              alt="Lasersnijwerk voor machinebouw"
+              loading="lazy"
+              width="600"
+              height="400"
+            />
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Machinebouw</span>
+              <h3 class="project-card__title">Freesframes en aandrijfconsoles</h3>
+              <p class="project-card__meta">Serie van 120 stuks &middot; Tolerantie 0.05mm</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80&auto=format"
+              alt="Stalen hekwerk en leuningen langs een brug"
+              loading="lazy"
+              width="600"
+              height="400"
+            />
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Infra & civiel</span>
+              <h3 class="project-card__title">Brugleuningen gemeente Amersfoort</h3>
+              <p class="project-card__meta">RVS 316L &middot; Gepolijst &middot; 340 meter</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80&auto=format"
+              alt="Industriele trap en bordes"
+              loading="lazy"
+              width="600"
+              height="400"
+            />
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Industrie</span>
+              <h3 class="project-card__title">Trappen en bordessen petrochemie</h3>
+              <p class="project-card__meta">Thermisch verzinkt &middot; NEN 3509</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=600&q=80&auto=format"
+              alt="Stalen interieur elements in restaurant"
+              loading="lazy"
+              width="600"
+              height="400"
+            />
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Interieur</span>
+              <h3 class="project-card__title">Corten bar & tafelonderstellen horeca</h3>
+              <p class="project-card__meta">Corten staal &middot; Op maat &middot; 28 stuks</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="cta-band section" id="contact">
+      <div class="container">
+        <div class="cta-band__layout">
+          <div class="cta-band__text reveal">
+            <h2 class="section__title">Uw project begint hier</h2>
+            <p class="section__sub">Stuur uw tekeningen of specificaties en ontvang binnen 24 uur een vrijblijvende offerte. Of bel ons direct.</p>
+            <div class="cta-band__contact-info">
+              <a href="tel:+31301234567" class="cta-band__phone">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                030-123 4567
+              </a>
+              <a href="mailto:info@vanderbergstaal.nl" class="cta-band__email">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                info@vanderbergstaal.nl
+              </a>
+            </div>
+          </div>
+
+          <form class="cta-form reveal" action="#" method="POST" novalidate>
+            <div class="cta-form__row">
+              <div class="cta-form__field">
+                <label for="form-name">Naam *</label>
+                <input type="text" id="form-name" name="name" required autocomplete="name" />
+              </div>
+              <div class="cta-form__field">
+                <label for="form-company">Bedrijf</label>
+                <input type="text" id="form-company" name="company" autocomplete="organization" />
+              </div>
+            </div>
+            <div class="cta-form__row">
+              <div class="cta-form__field">
+                <label for="form-email">E-mail *</label>
+                <input type="email" id="form-email" name="email" required autocomplete="email" />
+              </div>
+              <div class="cta-form__field">
+                <label for="form-phone">Telefoon</label>
+                <input type="tel" id="form-phone" name="phone" autocomplete="tel" />
+              </div>
+            </div>
+            <div class="cta-form__field">
+              <label for="form-message">Omschrijving van uw project *</label>
+              <textarea id="form-message" name="message" rows="4" required></textarea>
+            </div>
+            <div class="cta-form__field">
+              <label for="form-file" class="cta-form__file-label">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                Tekening uploaden (PDF, DXF, STEP)
+              </label>
+              <input type="file" id="form-file" name="file" accept=".pdf,.dxf,.step,.stp,.dwg" class="sr-only" />
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Offerte aanvragen</button>
+            <p class="cta-form__note">Reactie binnen 24 uur op werkdagen</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <div class="footer__logo">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect x="2" y="8" width="12" height="20" rx="1" fill="#F5A524"/>
+              <rect x="16" y="4" width="8" height="28" rx="1" fill="#E7EEF7"/>
+              <rect x="26" y="12" width="8" height="16" rx="1" fill="#A7B4C6"/>
+            </svg>
+            <span>Staalwerk Van der Berg B.V.</span>
+          </div>
+          <p class="footer__desc">Uw partner voor precisie staalbewerking sinds 2001. Van enkelstuks tot seriewerk.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Adres</h4>
+          <address>
+            Industrieweg 47<br />
+            3542 AD Utrecht<br />
+            Nederland
+          </address>
+        </div>
+        <div class="footer__col">
+          <h4>Openingstijden</h4>
+          <p>Ma – Vr: 07:00 – 17:00<br />Za – Zo: Gesloten</p>
+          <p class="footer__note">Spoedwerk in overleg</p>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <p>
+            <a href="tel:+31301234567">030-123 4567</a><br />
+            <a href="mailto:info@vanderbergstaal.nl">info@vanderbergstaal.nl</a>
+          </p>
+          <div class="footer__socials">
+            <a href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Staalwerk Van der Berg B.V. Alle rechten voorbehouden.</p>
+        <p>KvK 12345678 &middot; BTW NL001234567B01</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
