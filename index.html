@@ -3,35 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Staalwerk Van der Berg — Precisie in Staal</title>
-  <meta name="description" content="Staalwerk Van der Berg: uw specialist in lasersnijden, zetten, lassen en coaten van staal. ISO 9001 & VCA gecertificeerd. Offerte binnen 24 uur." />
+  <title>Dion Smit — Software Developer</title>
+  <meta name="description" content="Dion Smit — Software Developer in opleiding aan Hogeschool Rotterdam. Gepassioneerd over JavaScript, Python en het bouwen van slimme oplossingen." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
 
+  <!-- SCROLL PROGRESS -->
+  <div class="progress-bar" id="progressBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-hidden="true"></div>
+
   <!-- NAVIGATION -->
   <header class="nav" id="nav">
     <div class="nav__inner container">
-      <a href="#" class="nav__logo" aria-label="Staalwerk Van der Berg — naar homepagina">
-        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-          <rect x="2" y="8" width="12" height="20" rx="1" fill="#F5A524"/>
-          <rect x="16" y="4" width="8" height="28" rx="1" fill="#E7EEF7"/>
-          <rect x="26" y="12" width="8" height="16" rx="1" fill="#A7B4C6"/>
+      <a href="#" class="nav__logo" aria-label="Dion Smit — naar boven">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="0" y="0" width="32" height="32" rx="8" fill="rgba(56,189,248,0.12)"/>
+          <text x="16" y="22" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="13" fill="#38BDF8">DS</text>
         </svg>
-        <span>Van der Berg</span>
+        <span>Dion Smit</span>
       </a>
+
       <nav class="nav__links" aria-label="Hoofdnavigatie">
-        <a href="#capabilities">Capaciteiten</a>
-        <a href="#materials">Materialen</a>
-        <a href="#certifications">Certificeringen</a>
-        <a href="#projects">Projecten</a>
-        <a href="#contact" class="nav__cta">Offerte aanvragen</a>
+        <a href="#about" class="nav__link">Over mij</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#experience" class="nav__link">Ervaring</a>
+        <a href="#education" class="nav__link">Opleiding</a>
+        <a href="#contact" class="btn btn--primary btn--sm">Contact</a>
       </nav>
+
       <button class="nav__burger" id="navBurger" aria-label="Menu openen" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -40,466 +44,662 @@
 
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <nav class="mobile-menu__links" aria-label="Mobiele navigatie">
-      <a href="#capabilities">Capaciteiten</a>
-      <a href="#materials">Materialen</a>
-      <a href="#certifications">Certificeringen</a>
-      <a href="#projects">Projecten</a>
-      <a href="#contact" class="nav__cta">Offerte aanvragen</a>
+    <nav class="mobile-menu__nav" aria-label="Mobiele navigatie">
+      <a href="#about" class="mobile-menu__link">Over mij</a>
+      <a href="#skills" class="mobile-menu__link">Skills</a>
+      <a href="#experience" class="mobile-menu__link">Ervaring</a>
+      <a href="#education" class="mobile-menu__link">Opleiding</a>
+      <a href="#contact" class="mobile-menu__link mobile-menu__cta">Contact →</a>
     </nav>
+    <div class="mobile-menu__footer">
+      <a href="tel:+31643110782">064 311 0782</a>
+      <a href="mailto:115445@hr.nl">115445@hr.nl</a>
+    </div>
   </div>
 
   <main>
 
     <!-- HERO -->
     <section class="hero" id="hero">
-      <div class="hero__media">
-        <video
-          class="hero__video"
-          autoplay
-          muted
-          loop
-          playsinline
-          poster="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=80&auto=format"
-        >
-          <source src="https://assets.mixkit.co/videos/45349/45349-720.mp4" type="video/mp4" />
-        </video>
-        <!-- Static fallback if video fails -->
-        <img
-          class="hero__poster"
-          src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=80&auto=format"
-          alt=""
-          aria-hidden="true"
-        />
-        <div class="hero__overlay"></div>
-      </div>
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__grid-lines" aria-hidden="true"></div>
 
       <div class="hero__content container">
-        <div class="hero__badge reveal">ISO 9001 & VCA** Gecertificeerd</div>
-        <h1 class="hero__title reveal">
-          Precisie in staal.<br />
-          <span class="hero__title--accent">Van ontwerp tot oplevering.</span>
-        </h1>
-        <p class="hero__sub reveal">
-          Al meer dan 25 jaar de specialist in lasersnijden, CNC-zetten, constructielassen en oppervlaktebehandeling. Wij leveren kwaliteit — op tijd, elke keer.
-        </p>
-        <div class="hero__actions reveal">
-          <a href="#contact" class="btn btn--primary">Offerte aanvragen</a>
-          <a href="tel:+31301234567" class="btn btn--outline">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            Bel ons: 030-123 4567
-          </a>
-        </div>
+        <div class="hero__split">
 
-        <div class="hero__stats reveal">
-          <div class="hero__stat">
-            <span class="hero__stat-number" data-count="25">0</span><span class="hero__stat-suffix">+</span>
-            <span class="hero__stat-label">Jaar ervaring</span>
-          </div>
-          <div class="hero__stat">
-            <span class="hero__stat-number" data-count="3200">0</span><span class="hero__stat-suffix">+</span>
-            <span class="hero__stat-label">Projecten geleverd</span>
-          </div>
-          <div class="hero__stat">
-            <span class="hero__stat-number" data-count="98">0</span><span class="hero__stat-suffix">%</span>
-            <span class="hero__stat-label">Op tijd geleverd</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CAPABILITIES -->
-    <section class="capabilities section" id="capabilities">
-      <div class="container">
-        <div class="section__header reveal">
-          <span class="section__tag">Onze capaciteiten</span>
-          <h2 class="section__title">Alles onder een dak — van plaat tot eindproduct</h2>
-          <p class="section__sub">Volledig uitgerust machinepark voor elk staalproject. Grote series of enkelstuks.</p>
-        </div>
-
-        <div class="capabilities__grid">
-
-          <article class="cap-card cap-card--featured reveal">
-            <div class="cap-card__img-wrap">
-              <img
-                src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=720&q=80&auto=format"
-                alt="Industriele lasersnijmachine in werking met vonken"
-                loading="lazy"
-                width="720"
-                height="480"
-              />
+          <!-- Left: text -->
+          <div class="hero__left">
+            <div class="hero__badge reveal">
+              <span class="hero__badge-dot"></span>
+              Beschikbaar voor stages &amp; projecten
             </div>
-            <div class="cap-card__body">
-              <div class="cap-card__icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4m-2.93-7.07-2.83 2.83M7.76 16.24l-2.83 2.83m11.31 0-2.83-2.83M7.76 7.76 4.93 4.93"/></svg>
-              </div>
-              <h3 class="cap-card__title">Lasersnijden</h3>
-              <p class="cap-card__desc">Fiber-laser tot 12kW. Staal, RVS en aluminium tot 30mm. Tolerantie +/- 0.1mm. 24/7 geautomatiseerd met belading.</p>
-              <ul class="cap-card__specs">
-                <li>Tot 30mm dikte</li>
-                <li>3000 x 6000mm werkbereik</li>
-                <li>+/- 0.1mm tolerantie</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="cap-card reveal">
-            <div class="cap-card__body">
-              <div class="cap-card__icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              </div>
-              <h3 class="cap-card__title">CNC Zetten</h3>
-              <p class="cap-card__desc">CNC afkantpersen tot 320 ton en 4 meter. Complexe buigprofielen met hoge herhaalbaarheid.</p>
-            </div>
-          </article>
-
-          <article class="cap-card reveal">
-            <div class="cap-card__body">
-              <div class="cap-card__icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><path d="M14 12a2 2 0 1 0 4 0 2 2 0 0 0-4 0zm-4 0a2 2 0 1 0-4 0m8 0h-4m-4 0h4m0 0V4m0 16v-8"/></svg>
-              </div>
-              <h3 class="cap-card__title">Constructielassen</h3>
-              <p class="cap-card__desc">MIG/MAG, TIG en robotlassen. Gecertificeerd volgens EN 1090-2 EXC3 voor dragende constructies.</p>
-            </div>
-          </article>
-
-          <article class="cap-card reveal">
-            <div class="cap-card__body">
-              <div class="cap-card__icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-              </div>
-              <h3 class="cap-card__title">Coaten & Stralen</h3>
-              <p class="cap-card__desc">Poedercoaten, natlakken en conserveren. Eigen straalkamer voor optimale hechting tot SA 2.5.</p>
-            </div>
-          </article>
-
-          <article class="cap-card reveal">
-            <div class="cap-card__body">
-              <div class="cap-card__icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.5" aria-hidden="true"><path d="M4 20h16M4 20V10m16 10V10M4 10l8-6 8 6M8 14h2v4H8zm6 0h2v4h-2z"/></svg>
-              </div>
-              <h3 class="cap-card__title">Assemblage</h3>
-              <p class="cap-card__desc">Complete samenstellingen inclusief montage, boutverbindingen en kwaliteitscontrole. Klaar voor installatie.</p>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- MATERIALS & SPECS -->
-    <section class="materials section" id="materials">
-      <div class="container">
-        <div class="materials__layout">
-          <div class="materials__text reveal">
-            <span class="section__tag">Materialen & specificaties</span>
-            <h2 class="section__title">Elk staaltype,<br/>elke toepassing</h2>
-            <p class="section__sub">Wij verwerken een breed scala aan metalen en leveren conform uw technische eisen.</p>
-
-            <div class="materials__image-wrap">
-              <img
-                src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=640&q=80&auto=format"
-                alt="Gestapelde staalplaten in een magazijn"
-                loading="lazy"
-                width="640"
-                height="420"
-              />
-            </div>
-          </div>
-
-          <div class="materials__specs reveal">
-            <div class="spec-group">
-              <h3 class="spec-group__title">Materialen</h3>
-              <ul class="spec-list">
-                <li><span class="spec-list__dot"></span>Constructiestaal (S235 – S355)</li>
-                <li><span class="spec-list__dot"></span>RVS (304, 316L, Duplex)</li>
-                <li><span class="spec-list__dot"></span>Aluminium (5083, 6082)</li>
-                <li><span class="spec-list__dot"></span>Corten / weervast staal</li>
-                <li><span class="spec-list__dot"></span>Slijtplaat (Hardox 400/450)</li>
-              </ul>
-            </div>
-
-            <div class="spec-group">
-              <h3 class="spec-group__title">Specificaties</h3>
-              <div class="spec-table">
-                <div class="spec-row">
-                  <span class="spec-row__label">Plaatdikte</span>
-                  <span class="spec-row__value">0.5 – 30 mm</span>
-                </div>
-                <div class="spec-row">
-                  <span class="spec-row__label">Max. plaatformaat</span>
-                  <span class="spec-row__value">3000 x 6000 mm</span>
-                </div>
-                <div class="spec-row">
-                  <span class="spec-row__label">Tolerantie snijwerk</span>
-                  <span class="spec-row__value">+/- 0.1 mm</span>
-                </div>
-                <div class="spec-row">
-                  <span class="spec-row__label">Zetcapaciteit</span>
-                  <span class="spec-row__value">320 ton / 4000 mm</span>
-                </div>
-                <div class="spec-row">
-                  <span class="spec-row__label">Lascertificering</span>
-                  <span class="spec-row__value">EN 1090-2 EXC3</span>
-                </div>
-                <div class="spec-row">
-                  <span class="spec-row__label">Levertijd standaard</span>
-                  <span class="spec-row__value">5 – 10 werkdagen</span>
-                </div>
-                <div class="spec-row">
-                  <span class="spec-row__label">Spoedleveringen</span>
-                  <span class="spec-row__value">Vanaf 24 uur</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CERTIFICATIONS -->
-    <section class="certs section" id="certifications">
-      <div class="container">
-        <div class="section__header reveal">
-          <span class="section__tag">Kwaliteit & veiligheid</span>
-          <h2 class="section__title">Gecertificeerd op elk niveau</h2>
-          <p class="section__sub">Onze certificeringen garanderen dat elk product voldoet aan de hoogste industrienormen.</p>
-        </div>
-
-        <div class="certs__marquee reveal" aria-label="Certificeringen">
-          <div class="certs__track">
-            <div class="cert-badge">
-              <div class="cert-badge__icon">ISO</div>
-              <div class="cert-badge__text">
-                <strong>ISO 9001:2015</strong>
-                <span>Kwaliteitsmanagement</span>
-              </div>
-            </div>
-            <div class="cert-badge">
-              <div class="cert-badge__icon">VCA</div>
-              <div class="cert-badge__text">
-                <strong>VCA**</strong>
-                <span>Veiligheid, Gezondheid & Milieu</span>
-              </div>
-            </div>
-            <div class="cert-badge">
-              <div class="cert-badge__icon">CE</div>
-              <div class="cert-badge__text">
-                <strong>CE Markering</strong>
-                <span>EN 1090-1 / EN 1090-2</span>
-              </div>
-            </div>
-            <div class="cert-badge">
-              <div class="cert-badge__icon">EN</div>
-              <div class="cert-badge__text">
-                <strong>EN 1090-2 EXC3</strong>
-                <span>Uitvoeringsklasse 3</span>
-              </div>
-            </div>
-            <div class="cert-badge">
-              <div class="cert-badge__icon">ISO</div>
-              <div class="cert-badge__text">
-                <strong>ISO 3834-2</strong>
-                <span>Laskwaliteit</span>
-              </div>
-            </div>
-            <div class="cert-badge">
-              <div class="cert-badge__icon">NEN</div>
-              <div class="cert-badge__text">
-                <strong>NEN-EN 14399</strong>
-                <span>Boutverbindingen</span>
-              </div>
-            </div>
-            <!-- Duplicate set for seamless marquee -->
-            <div class="cert-badge" aria-hidden="true">
-              <div class="cert-badge__icon">ISO</div>
-              <div class="cert-badge__text">
-                <strong>ISO 9001:2015</strong>
-                <span>Kwaliteitsmanagement</span>
-              </div>
-            </div>
-            <div class="cert-badge" aria-hidden="true">
-              <div class="cert-badge__icon">VCA</div>
-              <div class="cert-badge__text">
-                <strong>VCA**</strong>
-                <span>Veiligheid, Gezondheid & Milieu</span>
-              </div>
-            </div>
-            <div class="cert-badge" aria-hidden="true">
-              <div class="cert-badge__icon">CE</div>
-              <div class="cert-badge__text">
-                <strong>CE Markering</strong>
-                <span>EN 1090-1 / EN 1090-2</span>
-              </div>
-            </div>
-            <div class="cert-badge" aria-hidden="true">
-              <div class="cert-badge__icon">EN</div>
-              <div class="cert-badge__text">
-                <strong>EN 1090-2 EXC3</strong>
-                <span>Uitvoeringsklasse 3</span>
-              </div>
-            </div>
-            <div class="cert-badge" aria-hidden="true">
-              <div class="cert-badge__icon">ISO</div>
-              <div class="cert-badge__text">
-                <strong>ISO 3834-2</strong>
-                <span>Laskwaliteit</span>
-              </div>
-            </div>
-            <div class="cert-badge" aria-hidden="true">
-              <div class="cert-badge__icon">NEN</div>
-              <div class="cert-badge__text">
-                <strong>NEN-EN 14399</strong>
-                <span>Boutverbindingen</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="projects section" id="projects">
-      <div class="container">
-        <div class="section__header reveal">
-          <span class="section__tag">Recente projecten</span>
-          <h2 class="section__title">Bewezen in de praktijk</h2>
-          <p class="section__sub">Een selectie van onze recente projecten in diverse sectoren.</p>
-        </div>
-
-        <div class="projects__grid">
-          <article class="project-card project-card--wide reveal">
-            <img
-              src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80&auto=format"
-              alt="Stalen draagconstructie voor commercieel gebouw"
-              loading="lazy"
-              width="800"
-              height="500"
-            />
-            <div class="project-card__overlay">
-              <span class="project-card__tag">Utiliteitsbouw</span>
-              <h3 class="project-card__title">Draagconstructie distributiecentrum Tilburg</h3>
-              <p class="project-card__meta">240 ton staal &middot; EN 1090-2 EXC3</p>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1513828583688-c52646db42da?w=600&q=80&auto=format"
-              alt="Lasersnijwerk voor machinebouw"
-              loading="lazy"
-              width="600"
-              height="400"
-            />
-            <div class="project-card__overlay">
-              <span class="project-card__tag">Machinebouw</span>
-              <h3 class="project-card__title">Freesframes en aandrijfconsoles</h3>
-              <p class="project-card__meta">Serie van 120 stuks &middot; Tolerantie 0.05mm</p>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80&auto=format"
-              alt="Stalen hekwerk en leuningen langs een brug"
-              loading="lazy"
-              width="600"
-              height="400"
-            />
-            <div class="project-card__overlay">
-              <span class="project-card__tag">Infra & civiel</span>
-              <h3 class="project-card__title">Brugleuningen gemeente Amersfoort</h3>
-              <p class="project-card__meta">RVS 316L &middot; Gepolijst &middot; 340 meter</p>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80&auto=format"
-              alt="Industriele trap en bordes"
-              loading="lazy"
-              width="600"
-              height="400"
-            />
-            <div class="project-card__overlay">
-              <span class="project-card__tag">Industrie</span>
-              <h3 class="project-card__title">Trappen en bordessen petrochemie</h3>
-              <p class="project-card__meta">Thermisch verzinkt &middot; NEN 3509</p>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=600&q=80&auto=format"
-              alt="Stalen interieur elements in restaurant"
-              loading="lazy"
-              width="600"
-              height="400"
-            />
-            <div class="project-card__overlay">
-              <span class="project-card__tag">Interieur</span>
-              <h3 class="project-card__title">Corten bar & tafelonderstellen horeca</h3>
-              <p class="project-card__meta">Corten staal &middot; Op maat &middot; 28 stuks</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA BAND -->
-    <section class="cta-band section" id="contact">
-      <div class="container">
-        <div class="cta-band__layout">
-          <div class="cta-band__text reveal">
-            <h2 class="section__title">Uw project begint hier</h2>
-            <p class="section__sub">Stuur uw tekeningen of specificaties en ontvang binnen 24 uur een vrijblijvende offerte. Of bel ons direct.</p>
-            <div class="cta-band__contact-info">
-              <a href="tel:+31301234567" class="cta-band__phone">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                030-123 4567
+            <h1 class="hero__title reveal">
+              Dion<br /><span class="hero__title-accent">Smit</span>
+            </h1>
+            <p class="hero__role reveal">
+              <span class="hero__role-tag">&lt;</span><span class="hero__role-text">Software Developer</span><span class="hero__role-tag"> /&gt;</span>
+            </p>
+            <p class="hero__sub reveal">
+              Student Software Development aan de Hogeschool Rotterdam.<br />
+              Gebrand op het bouwen van slimme, schaalbare oplossingen.
+            </p>
+            <div class="hero__actions reveal">
+              <a href="#contact" class="btn btn--primary btn--lg magnetic">
+                Neem contact op
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
               </a>
-              <a href="mailto:info@vanderbergstaal.nl" class="cta-band__email">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                info@vanderbergstaal.nl
+              <a href="#skills" class="btn btn--ghost btn--lg">
+                Bekijk mijn stack
               </a>
             </div>
           </div>
 
-          <form class="cta-form reveal" action="#" method="POST" novalidate>
-            <div class="cta-form__row">
-              <div class="cta-form__field">
-                <label for="form-name">Naam *</label>
-                <input type="text" id="form-name" name="name" required autocomplete="name" />
+          <!-- Right: photo -->
+          <div class="hero__right reveal">
+            <div class="hero__photo-wrap">
+              <div class="hero__photo-ring" aria-hidden="true"></div>
+              <div class="hero__photo-ring hero__photo-ring--outer" aria-hidden="true"></div>
+              <img
+                src="/photo.png"
+                alt="Dion Smit — Software Developer"
+                class="hero__photo"
+                width="380" height="380"
+              />
+              <div class="hero__photo-badge" aria-hidden="true">
+                <span>&lt;/&gt;</span>
               </div>
-              <div class="cta-form__field">
-                <label for="form-company">Bedrijf</label>
-                <input type="text" id="form-company" name="company" autocomplete="organization" />
+              <div class="hero__photo-tag hero__photo-tag--js" aria-hidden="true">JS</div>
+              <div class="hero__photo-tag hero__photo-tag--py" aria-hidden="true">PY</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Stats strip -->
+        <div class="hero__stats">
+          <div class="hero__stats-grid">
+            <div class="hero__stat">
+              <div>
+                <span class="hero__stat-num" data-count="20">0</span>
+              </div>
+              <span class="hero__stat-label">Jaar oud</span>
+            </div>
+            <div class="hero__stat-sep"></div>
+            <div class="hero__stat">
+              <div>
+                <span class="hero__stat-num" data-count="3">0</span><span class="hero__stat-suf">+</span>
+              </div>
+              <span class="hero__stat-label">Talen</span>
+            </div>
+            <div class="hero__stat-sep"></div>
+            <div class="hero__stat">
+              <div>
+                <span class="hero__stat-num" data-count="3">0</span>
+              </div>
+              <span class="hero__stat-label">Jaar ervaring</span>
+            </div>
+            <div class="hero__stat-sep"></div>
+            <div class="hero__stat">
+              <div>
+                <span class="hero__stat-num" data-count="2">0</span>
+              </div>
+              <span class="hero__stat-label">Gesproken talen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__label reveal">
+          <span class="section__num">01</span>
+          <span class="section__tag">Over mij</span>
+        </div>
+
+        <div class="about__layout">
+          <div class="about__left reveal">
+            <h2 class="section__title">Gedreven developer<br />met een doel</h2>
+            <p class="about__text">
+              Ik ben Dion Smit, een gepassioneerde softwareontwikkelaar in opleiding aan de Hogeschool Rotterdam.
+              Mijn doel is glashelder: over enkele jaren mijn eigen softwarebedrijf runnen.
+            </p>
+            <p class="about__text">
+              Ik geloof dat de beste software ontstaat wanneer je goed samenwerkt, creatief denkt
+              én effectief communiceert. Die combinatie breng ik mee in elk project en elke samenwerking.
+            </p>
+
+            <div class="about__info-grid">
+              <div class="about__info-item">
+                <span class="about__info-label">Locatie</span>
+                <span class="about__info-value">Schiedam, NL</span>
+              </div>
+              <div class="about__info-item">
+                <span class="about__info-label">Geboortedatum</span>
+                <span class="about__info-value">7 oktober 2005</span>
+              </div>
+              <div class="about__info-item">
+                <span class="about__info-label">E-mail</span>
+                <span class="about__info-value">115445@hr.nl</span>
+              </div>
+              <div class="about__info-item">
+                <span class="about__info-label">Telefoon</span>
+                <span class="about__info-value">064 311 0782</span>
+              </div>
+              <div class="about__info-item">
+                <span class="about__info-label">Opleiding</span>
+                <span class="about__info-value">HBO Software Dev.</span>
+              </div>
+              <div class="about__info-item">
+                <span class="about__info-label">Status</span>
+                <span class="about__info-value about__info-value--active">
+                  <span class="about__status-dot"></span>
+                  Beschikbaar
+                </span>
               </div>
             </div>
-            <div class="cta-form__row">
-              <div class="cta-form__field">
-                <label for="form-email">E-mail *</label>
-                <input type="email" id="form-email" name="email" required autocomplete="email" />
+          </div>
+
+          <div class="about__right reveal">
+            <div class="about__traits">
+              <div class="about__trait">
+                <div class="about__trait-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="about__trait-title">Clean Code</h3>
+                  <p class="about__trait-desc">Leesbare, onderhoudbare code is mijn standaard. Niet zomaar iets dat werkt — iets dat goed werkt.</p>
+                </div>
               </div>
-              <div class="cta-form__field">
-                <label for="form-phone">Telefoon</label>
-                <input type="tel" id="form-phone" name="phone" autocomplete="tel" />
+              <div class="about__trait">
+                <div class="about__trait-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="about__trait-title">Team speler</h3>
+                  <p class="about__trait-desc">Als teamleider én collega heb ik geleerd dat de beste resultaten samen worden bereikt.</p>
+                </div>
+              </div>
+              <div class="about__trait">
+                <div class="about__trait-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="about__trait-title">Altijd lerend</h3>
+                  <p class="about__trait-desc">Technologie evolueert constant — ik ook. Elke dag een nieuwe skill, elk project een nieuwe les.</p>
+                </div>
+              </div>
+              <div class="about__trait">
+                <div class="about__trait-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="about__trait-title">Resultaatgericht</h3>
+                  <p class="about__trait-desc">Ik focus op het opleveren van werkende, kwalitatieve producten — op tijd en naar verwachting.</p>
+                </div>
               </div>
             </div>
-            <div class="cta-form__field">
-              <label for="form-message">Omschrijving van uw project *</label>
-              <textarea id="form-message" name="message" rows="4" required></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section__label reveal">
+          <span class="section__num">02</span>
+          <span class="section__tag">Vaardigheden</span>
+        </div>
+        <div class="section__header reveal">
+          <h2 class="section__title">Tech stack &amp;<br />soft skills</h2>
+          <p class="section__sub">Mijn technische toolkit groeit elk semester — aangevuld met sterke interpersoonlijke vaardigheden.</p>
+        </div>
+
+        <div class="skills__layout">
+
+          <!-- Technical skills -->
+          <div class="skills__col reveal">
+            <div class="skills__group-header">
+              <span class="section__tag">Technisch</span>
             </div>
-            <div class="cta-form__field">
-              <label for="form-file" class="cta-form__file-label">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-                Tekening uploaden (PDF, DXF, STEP)
-              </label>
-              <input type="file" id="form-file" name="file" accept=".pdf,.dxf,.step,.stp,.dwg" class="sr-only" />
+            <div class="skill-bars">
+              <div class="skill-bar">
+                <div class="skill-bar__header">
+                  <span class="skill-bar__name">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    JavaScript
+                  </span>
+                  <span class="skill-bar__level">Intermediate</span>
+                </div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" data-width="70"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar">
+                <div class="skill-bar__header">
+                  <span class="skill-bar__name">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    HTML &amp; CSS
+                  </span>
+                  <span class="skill-bar__level">Gevorderd</span>
+                </div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" data-width="80"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar">
+                <div class="skill-bar__header">
+                  <span class="skill-bar__name">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    Python
+                  </span>
+                  <span class="skill-bar__level">Intermediate</span>
+                </div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" data-width="65"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar">
+                <div class="skill-bar__header">
+                  <span class="skill-bar__name">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    Git &amp; Version Control
+                  </span>
+                  <span class="skill-bar__level">Basis</span>
+                </div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" data-width="52"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar">
+                <div class="skill-bar__header">
+                  <span class="skill-bar__name">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    SQL / Databases
+                  </span>
+                  <span class="skill-bar__level">Basis</span>
+                </div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" data-width="48"></div>
+                </div>
+              </div>
             </div>
-            <button type="submit" class="btn btn--primary btn--full">Offerte aanvragen</button>
-            <p class="cta-form__note">Reactie binnen 24 uur op werkdagen</p>
+          </div>
+
+          <!-- Soft skills + languages -->
+          <div class="skills__col reveal">
+            <div class="skills__group-header">
+              <span class="section__tag">Persoonlijk</span>
+            </div>
+            <div class="soft-skills">
+              <div class="soft-skill">
+                <div class="soft-skill__icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong class="soft-skill__name">Teamwork</strong>
+                  <p class="soft-skill__desc">Effectief samenwerken, ook onder druk</p>
+                </div>
+              </div>
+              <div class="soft-skill">
+                <div class="soft-skill__icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong class="soft-skill__name">Communicatie</strong>
+                  <p class="soft-skill__desc">Helder presenteren van ideeën en producten</p>
+                </div>
+              </div>
+              <div class="soft-skill">
+                <div class="soft-skill__icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong class="soft-skill__name">Probleemoplossend</strong>
+                  <p class="soft-skill__desc">Creatief meedenken naar de beste oplossing</p>
+                </div>
+              </div>
+              <div class="soft-skill">
+                <div class="soft-skill__icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong class="soft-skill__name">Leiderschap</strong>
+                  <p class="soft-skill__desc">Ervaring als teamleider in professionele omgeving</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="skills__langs">
+              <div class="skills__group-header" style="margin-top: 36px;">
+                <span class="section__tag">Talen</span>
+              </div>
+              <div class="lang-tags">
+                <div class="lang-tag">
+                  <span class="lang-tag__code">NL</span>
+                  <div>
+                    <span class="lang-tag__name">Nederlands</span>
+                    <span class="lang-tag__level">Moedertaal</span>
+                  </div>
+                </div>
+                <div class="lang-tag">
+                  <span class="lang-tag__code">EN</span>
+                  <div>
+                    <span class="lang-tag__name">Engels</span>
+                    <span class="lang-tag__level">Gevorderd (3 jaar Engels onderwijs)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section__label reveal">
+          <span class="section__num">03</span>
+          <span class="section__tag">Werkervaring</span>
+        </div>
+        <div class="section__header reveal">
+          <h2 class="section__title">Ervaring die<br />het verschil maakt</h2>
+          <p class="section__sub">Van teamleider tot keeperstrainer — ik neem overal verantwoordelijkheid.</p>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <div class="timeline__meta">
+                  <span class="timeline__period">2022 — heden</span>
+                  <span class="timeline__badge">Horeca</span>
+                </div>
+                <h3 class="timeline__title">Teamleider</h3>
+                <p class="timeline__company">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                  Personalia van de Ree Horeca · Vlaardingen
+                </p>
+              </div>
+              <p class="timeline__desc">Leiden van het team in het restaurant. Collega's aansturen, inroosteren en motiveren zodat de service soepel verloopt en gasten tevreden zijn. Verantwoordelijk voor dagelijkse operaties.</p>
+              <ul class="timeline__achievements">
+                <li>Teamcoördinatie en shift-planning</li>
+                <li>Kwaliteitsbewaking van de service</li>
+                <li>Leidinggeven aan een team van collega's</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <div class="timeline__meta">
+                  <span class="timeline__period">sep 2024 — heden</span>
+                  <span class="timeline__badge">Sport</span>
+                </div>
+                <h3 class="timeline__title">Vrijwillig Keeperstrainer</h3>
+                <p class="timeline__company">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                  CMO · Vlaardingen
+                </p>
+              </div>
+              <p class="timeline__desc">Vrijwillig keeperstraining geven aan jonge talentvolle keepers van 12 tot en met 16 jaar. Technische coaching gecombineerd met mentale begeleiding en motivatie.</p>
+              <ul class="timeline__achievements">
+                <li>Training van 12–16 jarige keepers</li>
+                <li>Technische &amp; mentale coaching</li>
+                <li>Vrijwillige bijdrage aan jeugdsport</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <div class="timeline__meta">
+                  <span class="timeline__period">2020 — 2022</span>
+                  <span class="timeline__badge">Retail</span>
+                </div>
+                <h3 class="timeline__title">Vakkenvuller</h3>
+                <p class="timeline__company">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                  Albert Heijn · Schiedam
+                </p>
+              </div>
+              <p class="timeline__desc">Vakken efficiënt bijvullen en schappen netjes houden. Eerste werkervaring met stressbestendigheid, efficiëntie en klantgerichtheid.</p>
+              <ul class="timeline__achievements">
+                <li>Eerste professionele werkervaring</li>
+                <li>Efficiënt werken in een team</li>
+                <li>Klantgericht en nauwkeurig</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section__label reveal">
+          <span class="section__num">04</span>
+          <span class="section__tag">Opleiding</span>
+        </div>
+        <div class="section__header reveal">
+          <h2 class="section__title">Bouwen aan<br />mijn fundament</h2>
+          <p class="section__sub">Van HAVO tot HBO Software Development — elke stap maakt me een betere developer.</p>
+        </div>
+
+        <div class="education__grid">
+
+          <div class="edu-card edu-card--active reveal">
+            <div class="edu-card__top">
+              <span class="edu-card__period">aug 2024 — heden</span>
+              <span class="edu-card__status">In uitvoering</span>
+            </div>
+            <div class="edu-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h3 class="edu-card__title">HBO Software Development</h3>
+            <p class="edu-card__institution">Hogeschool Rotterdam</p>
+            <p class="edu-card__desc">Brede HBO-opleiding in softwareontwikkeling met focus op moderne webtechnologieën, databases, software architectuur en agile werken. Alle vakken van jaar 1 succesvol behaald.</p>
+            <ul class="edu-card__highlights">
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                JavaScript &amp; Webdevelopment
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Python &amp; Dataverwerking
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Software Engineering principes
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Agile / Scrum methodologie
+              </li>
+            </ul>
+          </div>
+
+          <div class="edu-card reveal">
+            <div class="edu-card__top">
+              <span class="edu-card__period">2016 — 2021</span>
+              <span class="edu-card__status edu-card__status--done">Behaald</span>
+            </div>
+            <div class="edu-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
+              </svg>
+            </div>
+            <h3 class="edu-card__title">HAVO — Natuur &amp; Gezondheid</h3>
+            <p class="edu-card__institution">Spekinghoek · Schiedam</p>
+            <p class="edu-card__desc">HAVO afgerond met profiel Natuur &amp; Gezondheid. Eerste drie jaar volledig in het Engels gevolgd. Diploma behaald in 2021 zonder herkansingen.</p>
+            <ul class="edu-card__highlights">
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Eerste 3 jaar volledig in het Engels
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Profiel: Natuur &amp; Gezondheid
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Diploma behaald zonder vertraging
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__layout">
+
+          <div class="contact__info reveal">
+            <div class="section__label">
+              <span class="section__num">05</span>
+              <span class="section__tag">Contact</span>
+            </div>
+            <h2 class="section__title">Laten we<br />samenwerken</h2>
+            <p class="section__sub">Op zoek naar een gemotiveerde developer voor een stage, project of samenwerking? Stuur mij een bericht.</p>
+
+            <div class="contact__details">
+              <a href="tel:+31643110782" class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact__detail-label">Telefoon</span>
+                  <span class="contact__detail-value">064 311 0782</span>
+                </div>
+              </a>
+
+              <a href="mailto:115445@hr.nl" class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact__detail-label">E-mail</span>
+                  <span class="contact__detail-value">115445@hr.nl</span>
+                </div>
+              </a>
+
+              <div class="contact__detail contact__detail--nolink">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact__detail-label">Locatie</span>
+                  <span class="contact__detail-value">Schiedam, Zuid-Holland</span>
+                </div>
+              </div>
+
+              <div class="contact__detail contact__detail--nolink">
+                <div class="contact__detail-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact__detail-label">Beschikbaarheid</span>
+                  <span class="contact__detail-value">Direct beschikbaar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm" action="#" method="POST" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <input type="text" id="f-name" name="name" required autocomplete="name" placeholder=" " />
+                <label for="f-name">Naam *</label>
+              </div>
+              <div class="form-field">
+                <input type="text" id="f-company" name="company" autocomplete="organization" placeholder=" " />
+                <label for="f-company">Bedrijf / Organisatie</label>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <input type="email" id="f-email" name="email" required autocomplete="email" placeholder=" " />
+                <label for="f-email">E-mail *</label>
+              </div>
+              <div class="form-field">
+                <input type="tel" id="f-phone" name="phone" autocomplete="tel" placeholder=" " />
+                <label for="f-phone">Telefoon</label>
+              </div>
+            </div>
+            <div class="form-field">
+              <textarea id="f-message" name="message" rows="4" required placeholder=" "></textarea>
+              <label for="f-message">Bericht *</label>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--full magnetic">
+              Stuur bericht
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <p class="form-note">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Ik reageer zo snel mogelijk op jouw bericht
+            </p>
           </form>
+
         </div>
       </div>
     </section>
@@ -509,54 +709,65 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <div class="footer__grid">
-        <div class="footer__col">
+      <div class="footer__top">
+        <div class="footer__brand">
           <div class="footer__logo">
-            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-              <rect x="2" y="8" width="12" height="20" rx="1" fill="#F5A524"/>
-              <rect x="16" y="4" width="8" height="28" rx="1" fill="#E7EEF7"/>
-              <rect x="26" y="12" width="8" height="16" rx="1" fill="#A7B4C6"/>
+            <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="0" y="0" width="32" height="32" rx="8" fill="rgba(56,189,248,0.12)"/>
+              <text x="16" y="22" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="13" fill="#38BDF8">DS</text>
             </svg>
-            <span>Staalwerk Van der Berg B.V.</span>
+            <span>Dion Smit</span>
           </div>
-          <p class="footer__desc">Uw partner voor precisie staalbewerking sinds 2001. Van enkelstuks tot seriewerk.</p>
-        </div>
-        <div class="footer__col">
-          <h4>Adres</h4>
-          <address>
-            Industrieweg 47<br />
-            3542 AD Utrecht<br />
-            Nederland
-          </address>
-        </div>
-        <div class="footer__col">
-          <h4>Openingstijden</h4>
-          <p>Ma – Vr: 07:00 – 17:00<br />Za – Zo: Gesloten</p>
-          <p class="footer__note">Spoedwerk in overleg</p>
-        </div>
-        <div class="footer__col">
-          <h4>Contact</h4>
-          <p>
-            <a href="tel:+31301234567">030-123 4567</a><br />
-            <a href="mailto:info@vanderbergstaal.nl">info@vanderbergstaal.nl</a>
-          </p>
+          <p class="footer__tagline">Software Developer in opleiding.<br />Bouwen aan de toekomst, één commit tegelijk.</p>
           <div class="footer__socials">
-            <a href="#" aria-label="LinkedIn">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <a href="#" aria-label="LinkedIn profiel">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>
+              </svg>
             </a>
-            <a href="#" aria-label="Instagram">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            <a href="#" aria-label="GitHub profiel">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
             </a>
+          </div>
+        </div>
+
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h4 class="footer__col-title">Navigatie</h4>
+            <ul class="footer__links">
+              <li><a href="#about">Over mij</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#experience">Ervaring</a></li>
+              <li><a href="#education">Opleiding</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__col-title">Contact</h4>
+            <ul class="footer__links">
+              <li><a href="mailto:115445@hr.nl">115445@hr.nl</a></li>
+              <li><a href="tel:+31643110782">064 311 0782</a></li>
+              <li>Schiedam, NL</li>
+            </ul>
           </div>
         </div>
       </div>
+
       <div class="footer__bottom">
-        <p>&copy; 2025 Staalwerk Van der Berg B.V. Alle rechten voorbehouden.</p>
-        <p>KvK 12345678 &middot; BTW NL001234567B01</p>
+        <p class="footer__copy">© 2025 Dion Smit. Gebouwd met passie voor code.</p>
+        <p class="footer__mono">// Always learning, always building</p>
       </div>
     </div>
   </footer>
 
-  <script type="module" src="/main.js"></script>
+  <button class="back-to-top" id="backToTop" aria-label="Terug naar boven">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="/main.js" type="module"></script>
 </body>
 </html>
